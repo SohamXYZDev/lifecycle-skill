@@ -1,0 +1,12 @@
+{
+  "name": "lifecycle",
+  "description": "Continuous, high-EV execution workflow for solo founders with strict approval gates, CAPTCHA escalation, and anti-ban compliance.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Soham Mitra"
+  },
+  "homepage": "https://github.com/SohamXYZDev/lifecycle-skill",
+  "repository": "https://github.com/SohamXYZDev/lifecycle-skill",
+  "license": "MIT",
+  "keywords": ["agent-skills", "solo-founder", "workflow", "automation", "safety", "growth"]
+}
