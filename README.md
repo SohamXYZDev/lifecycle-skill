@@ -1,6 +1,6 @@
 # lifecycle-skill
 
-An Agent Skill that turns coding agents into a continuous, high-EV execution loop for solo founders — without letting them spam people, trip platform bans, or silently submit broken forms.
+An Agent Skill that turns coding agents into a continuous, high-EV execution loop for developers, indie builders, and operators — without letting them spam people, trip platform bans, or silently submit broken forms.
 
 Built and open-sourced by [Soham Mitra (`SohamXYZ`)](https://www.sohamxyz.com).
 
