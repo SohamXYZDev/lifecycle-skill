@@ -40,6 +40,10 @@ Copy `SKILL.md` into your agent's skills directory, or clone this repo there so 
 
 Invoke `/lifecycle` (or reference `SKILL.md`) when you want an agent to work across a product or portfolio autonomously while keeping you as the final approval gate on anything public or irreversible.
 
+## Works great with
+
+- [oss-contributor-skill](https://github.com/SohamXYZDev/oss-contributor-skill) — strict pre-flight vetting workflow for open-source PRs via `gh` CLI (collision checks, policy vetting, surgical diffs, and PR template integrity).
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
