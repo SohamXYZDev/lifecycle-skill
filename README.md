@@ -1,6 +1,6 @@
 # lifecycle-skill
 
-An Agent Skill that turns coding agents into a continuous, high-EV execution loop for developers, indie builders, and operators — without letting them spam people, trip platform bans, or silently submit broken forms.
+An Agent Skill that turns AI coding agents into a continuous, high-signal execution loop for anyone shipping projects (engineers, researchers, builders, students, and operators) without letting them spam people, trip platform bans, or silently submit broken forms.
 
 Built and open-sourced by [Soham Mitra (`SohamXYZ`)](https://www.sohamxyz.com).
 
@@ -10,7 +10,7 @@ Most autonomous agent prompts fail in one of two ways: they stop every two steps
 
 `lifecycle` splits the difference cleanly:
 
-- **Continuous work loop:** Keeps moving through safe, high-EV work (bug fixes, telemetry cleanup, SEO audits, lead research, grant pre-staging, open-source PRs) without idle stalling.
+- **Continuous work loop:** Keeps moving through safe, high-value work (bug fixes, research sweeps, data audits, docs, PRs, outreach prep, and form staging) without idle stalling.
 - **Structured approval gates:** Requires a prompt showing the exact title, recipient, body, or form fields before any outbound DM, email, public post, grant submission, or spend.
 - **CAPTCHA & login escalation:** Never tries to bypass bot checks and never silently drops the task — pauses, points to the exact tab, and resumes after you clear it.
 - **Anti-ban discipline:** Checks subreddit/community rules, posting windows, flair requirements, and rate limits before drafting.
@@ -38,7 +38,7 @@ Copy `SKILL.md` into your agent's skills directory, or clone this repo there so 
 
 ## Usage
 
-Invoke `/lifecycle` (or reference `SKILL.md`) when you want an agent to work across a product or portfolio autonomously while keeping you as the final approval gate on anything public or irreversible.
+Invoke `/lifecycle` (or reference `SKILL.md`) when you want an agent to work across any project, repo, or workflow autonomously while keeping you as the final approval gate on anything public or irreversible.
 
 ## Works great with
 
